@@ -1,5 +1,9 @@
 # Nepal Business Research Knowledge Base
 
+## Live Site
+
+https://aayushms.github.io/business-ideas-nepal/
+
 ## Welcome!
 
 This knowledge base is your comprehensive guide to starting a business in Kathmandu, Nepal. It contains frameworks, market research, business ideas with analysis, financial concepts, and practical exercises to help you move from idea to launch.
